@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sparkyard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="game-stage" aria-label="Sparkyard game">
+      <div id="game" aria-label="Sparkyard world"></div>
+
+      <header class="hud">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <h1>Sparkyard</h1>
+            <p id="trend">Loading trend...</p>
+          </div>
+        </div>
+        <div class="stats" aria-label="Game stats">
+          <span><strong id="sparks">0</strong> Sparks</span>
+          <span><strong id="fans">0</strong> Fans</span>
+          <span><strong id="energy">0</strong> Energy</span>
+          <span><strong id="rank">Rookie</strong></span>
+        </div>
+      </header>
+
+      <aside class="toolbox" aria-label="Build tools">
+        <div class="palette" id="palette"></div>
+        <div class="tool-row">
+          <button class="icon-button active" id="buildTool" type="button" title="Build" aria-label="Build">+</button>
+          <button class="icon-button" id="eraseTool" type="button" title="Erase" aria-label="Erase">-</button>
+          <button class="icon-button" id="cameraTool" type="button" title="Center" aria-label="Center">[]</button>
+        </div>
+      </aside>
+
+      <aside class="challenge-panel" aria-label="Challenge board">
+        <h2>Today</h2>
+        <div id="challengeList" class="challenge-list"></div>
+        <button id="shareButton" type="button" class="wide-button">Share Code</button>
+        <div class="share-box">
+          <textarea id="shareCode" aria-label="World share code" spellcheck="false"></textarea>
+          <div class="share-actions">
+            <button id="copyButton" type="button">Copy</button>
+            <button id="loadButton" type="button">Remix</button>
+          </div>
+        </div>
+      </aside>
+
+      <nav class="mobile-pad" aria-label="Movement controls">
+        <button data-dir="up" aria-label="Up">^</button>
+        <button data-dir="left" aria-label="Left">&lt;</button>
+        <button data-dir="down" aria-label="Down">v</button>
+        <button data-dir="right" aria-label="Right">&gt;</button>
+      </nav>
+    </section>
+  </main>
+
+  <script src="lib/phaser.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
